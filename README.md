@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/akshara1057/DSA-in-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/akshara1057/DSA-in-Java/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/akshara1057/DSA-in-Java/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/akshara1057/DSA-in-Java/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/akshara1057/DSA-in-Java/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/akshara1057/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/akshara1057/DSA-in-Java/tree/master/0643-maximum-average-subarray-i) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/akshara1057/DSA-in-Java/tree/master/0018-4sum) |
 | [0242-valid-anagram](https://github.com/akshara1057/DSA-in-Java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/akshara1057/DSA-in-Java/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/akshara1057/DSA-in-Java/tree/master/0455-assign-cookies) |
 | [0922-sort-array-by-parity-ii](https://github.com/akshara1057/DSA-in-Java/tree/master/0922-sort-array-by-parity-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshara1057/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara1057/DSA-in-Java/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshara1057/DSA-in-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/akshara1057/DSA-in-Java/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/akshara1057/DSA-in-Java/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/akshara1057/DSA-in-Java/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/akshara1057/DSA-in-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/akshara1057/DSA-in-Java/tree/master/0922-sort-array-by-parity-ii) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/akshara1057/DSA-in-Java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/akshara1057/DSA-in-Java/tree/master/0455-assign-cookies) |
 | [1386-cinema-seat-allocation](https://github.com/akshara1057/DSA-in-Java/tree/master/1386-cinema-seat-allocation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshara1057/DSA-in-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1927-sum-game](https://github.com/akshara1057/DSA-in-Java/tree/master/1927-sum-game) |
@@ -400,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara1057/DSA-in-Java/tree/master/2333-minimum-sum-of-squared-difference) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/akshara1057/DSA-in-Java/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
