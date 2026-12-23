@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/akshara1057/DSA-in-Java/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/akshara1057/DSA-in-Java/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/akshara1057/DSA-in-Java/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/akshara1057/DSA-in-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/akshara1057/DSA-in-Java/tree/master/0268-missing-number) |
